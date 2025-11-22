@@ -1,0 +1,16 @@
+{
+	"languageserver": {
+		"terraform": {
+			"command": "terraform-lsp",
+			"filetypes": [
+				"terraform",
+				"tf"
+			],
+			"initializationOptions": {},
+			"settings": {}
+		}
+	},
+ "go.goplsOptions": {
+   "gofumpt": true
+ }
+}
